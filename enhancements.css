@@ -24,3 +24,13 @@ button,select,input{font:inherit}button{cursor:pointer}button:focus-visible,a:fo
 .timeline-event .timeline-context{font-size:14px;line-height:1.6;margin:10px 0 6px}.timeline-event .timeline-basis{line-height:1.5;opacity:.75}.timeline-event .timeline-source{display:inline-block;font-size:12px;margin-top:6px;text-underline-offset:3px}
 
 .station-map-button{appearance:none;border:0;border-bottom:1px dotted currentColor;background:transparent;color:#75cadf;font:inherit;text-align:left;line-height:1.5;padding:2px 0;cursor:pointer}.station-map-button:hover,.station-map-button:focus-visible{color:#fff;border-bottom-style:solid}.station-map-button:focus-visible{outline:2px solid #f3d7a0;outline-offset:4px}.station-source-link{font-size:12px;margin-left:6px;white-space:nowrap}
+
+/* Map choices sit below each map so they never cover the route. */
+.ge-map-style{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:8px 0 12px;min-width:0;text-align:left}
+.ge-map-style label{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:14px;font-weight:600;margin:0}
+.ge-map-style select{font:inherit;font-weight:400;min-height:42px;width:auto;max-width:100%;padding:8px 34px 8px 10px;border:1px solid #9aa5ad;border-radius:5px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2325292d' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;color:#25292d;appearance:none;color-scheme:light}
+.ge-map-style select:focus-visible{outline:3px solid #3aa6a0;outline-offset:2px}
+.ge-map-style-status{flex-basis:100%;font-size:14px;line-height:1.4;margin:0!important;max-width:100%}
+.ge-map-style-status:empty{display:none}
+
+.voyage-map-column{min-width:0}#voyageMapStyle{padding:0 12px}.chart-location>.ge-map-style{padding:0 12px}
